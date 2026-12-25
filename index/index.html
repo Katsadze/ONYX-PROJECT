@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ONYX | Born to Move</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Epilogue:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="index.css">
+  
+</head>
+<body>
+
+  <!-- Moving announcement bar (index.js repeats the item to fill any screen) -->
+  <div class="marquee" aria-label="Free shipping on orders over $40">
+    <div class="marquee-track" aria-hidden="true">
+      <div class="marquee-group">
+        <span class="marquee-item">Free shipping on orders over $40 <b>⚡&#xFE0E;</b></span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+  <div class="hero">
+    <header class="header">
+      <a href="#" class="logo">ONYX</a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#formulas">Shop All</a>
+        <a href="#">Our Story</a>
+        <a href="#">Contact</a>
+      </nav>
+
+      <div class="actions">
+        <a href="#" class="login" aria-label="Log in">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><circle cx="12" cy="9" r="4" fill="#fff"/><path d="M4.8 19.2a8 8 0 0 1 14.4 0 10 10 0 0 1-14.4 0z" fill="#fff"/></svg>
+          <span>Log In</span>
+        </a>
+        <a href="#" class="cart" aria-label="Cart, 0 items">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h3l2.5 12h11L21 7H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+        <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <h1 class="headline">Born to<br>Move</h1>
+
+    <div class="cans">
+      <!--
+        ================= YOUR CAN IMAGES GO HERE =================
+        When your cans are ready:
+        1. Make them transparent PNGs, standing upright, cropped tightly
+           (about 500 x 1200 px). The tilt is added by CSS.
+        2. Put them in an "images" folder next to index.html.
+        3. In each slot below, delete the whole <div class="can ...">…</div>
+           and use the <img> line shown in that slot's comment.
+        ===========================================================
+      -->
+
+      <!-- LEFT CAN -->
+      <div class="can-slot slot-left" data-depth="18">
+        <div class="can-float">
+          <img class="can-img" src="ONYX  RED.png" alt="ONYX energy drink">
+          <div class="can can-black" role="img" aria-label="ONYX energy drink, black can">
+            <span class="can-brand">ONYX</span><span class="can-note">Energy drink</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MIDDLE CAN -->
+      <div class="can-slot slot-middle" data-depth="10">
+        <div class="can-float">
+          <img class="can-img" src="ONYX BLUE.png" alt="ONYX energy drink">
+          <div class="can can-white" role="img" aria-label="ONYX energy drink, white can">
+            <span class="can-brand">ONYX</span><span class="can-note">Energy drink</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT CAN -->
+      <div class="can-slot slot-right" data-depth="24">
+        <div class="can-float">
+          <img class="can-img" src="ONYX SILVER.png" alt="ONYX energy drink"> 
+          <div class="can can-marble" role="img" aria-label="ONYX energy drink, marble can">
+            <span class="can-brand">ONYX</span><span class="can-note">Energy drink</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2><strong>Bold energy</strong> for every move you make</h2>
+      <p>Clean energy formulas engineered to sustain your performance and amplify your daily output without the crash</p>
+      <div class="card-buttons">
+        <a href="#formulas" class="btn btn-solid">Shop Now</a>
+        <a href="#" class="btn btn-outline">Learn More</a>
+      </div>
+    </section>
+    </div>
+
+  <!-- ============ EXPLORE OUR FORMULAS ============ -->
+  <section class="formulas" id="formulas">
+    <h2 class="formulas-title">Explore <strong>Our Formulas</strong></h2>
+
+    <div class="formula-grid">
+        <article class="formula">
+          <div class="formula-can">
+            
+                 <img class="can-img" src="boost blend.png" alt="Boost Blends can"> 
+            <div class="can can-marble" role="img" aria-label="Boost Blends can"><span class="can-brand"></span></div>
+          </div>
+
+          <div class="formula-label">
+            <h3>BOOST BLEND</h3>
+            <a href="#most-wanted" class="round-btn" aria-label="See Boost Blends">↘&#xFE0E;</a>
+          </div>
+        </article>
+
+        <article class="formula">
+
+          <div class="formula-can">
+            
+                 <img class="can-img" src="zero sugar.png" alt="Zero Sugar can">
+            <div class="can can-black" role="img" aria-label="Zero Sugar can"><span class="can-brand"></span></div>
+          </div>
+          <div class="formula-label">
+            <h3>ZERO SUGAR</h3>
+            <a href="#most-wanted" class="round-btn" aria-label="See Zero Sugar">↘&#xFE0E;</a>
+          </div>
+        </article>
+        <article class="formula">
+          <div class="formula-can">
+            
+                 <img class="can-img" src="classic charge.png" alt="Classic Charge can">
+            <div class="can can-white" role="img" aria-label="Classic Charge can"><span class="can-brand"></span></div>
+          </div>
+          <div class="formula-label">
+            <h3>CLASSIC CHARGE</h3>
+            <a href="#most-wanted" class="round-btn" aria-label="See Classic Charge">↘&#xFE0E;</a>
+          </div>
+        </article>
+    </div>
+
+    <div class="wanted" id="most-wanted">
+      <div class="wanted-card">
+        <h2><strong>Most</strong> Wanted Energy</h2>
+        <p>The highest-rated formulas chosen by our active community daily</p>
+        <a href="#" class="btn">View All Products</a>
+      </div>
+
+      <div class="slider">
+       
+        <ul class="product-list" tabindex="0" aria-label="Most wanted flavors"></ul>
+        <div class="slider-controls">
+          <button type="button" class="round-btn" data-dir="-1" aria-label="Previous flavors">←</button>
+          <button type="button" class="round-btn" data-dir="1" aria-label="Next flavors">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+
+  <script src="index.js"></script>
+</body>
+</html>

@@ -73,22 +73,22 @@ document.addEventListener("keydown", (event) => {
    While image is empty, a placeholder can is shown. */
 
 const PRODUCTS = [
-  { name: "Electric Orchard",  price: 9.99, skin: "marble",  image: "boost blend.png" },
-  { name: "Midnight Cherry",   price: 9.99, skin: "white",   image: "classic charge.png" },
-  { name: "Pineapple Passion", price: 9.99, skin: "stripes", image: "pineapple passion.png" },
-  { name: "Arctic Mint",       price: 9.99, skin: "silver",  image: "zero sugar.png" },
-  { name: "Black Grape",       price: 9.99, skin: "black",   image: "black grape.png" },
-  { name: "Mango Rush",        price: 9.99, skin: "marble",  image: "mango rush.png" },
-  { name: "Lime Voltage",      price: 9.99, skin: "white",   image: "lime voltage.png" },
-  { name: "Blue Raspberry",    price: 9.99, skin: "stripes", image: "blue raspberry.png" },
-  { name: "Watermelon Wave",   price: 9.99, skin: "silver",  image: "watermelon wave.png" },
-  { name: "Peach Surge",       price: 9.99, skin: "black",   image: "peach surge.png" },
-  { name: "Citrus Storm",      price: 9.99, skin: "marble",  image: "citrus storm.png" },
-  { name: "Wild Berry",        price: 9.99, skin: "white",   image: "wild berry.png" },
-  { name: "Coconut Frost",     price: 9.99, skin: "stripes", image: "coconut frost.png" },
-  { name: "Green Apple",       price: 9.99, skin: "silver",  image: "green apple.png" },
-  { name: "Guava Glow",        price: 9.99, skin: "black",   image: "guava glow.png" },
-  { name: "Cola Charge",       price: 9.99, skin: "marble",  image: "cola charge.png" },
+  { name: "Electric Orchard",  price: 2.99, skin: "marble",  image: "boost blend.png" },
+  { name: "Midnight Cherry",   price: 2.49, skin: "white",   image: "classic charge.png" },
+  { name: "Pineapple Passion", price: 2.99, skin: "stripes", image: "pineapple passion.png" },
+  { name: "Arctic Mint",       price: 2.69, skin: "silver",  image: "zero sugar.png" },
+  { name: "Black Grape",       price: 2.49, skin: "black",   image: "black grape.png" },
+  { name: "Mango Rush",        price: 2.99, skin: "marble",  image: "mango rush.png" },
+  { name: "Lime Voltage",      price: 2.69, skin: "white",   image: "lime voltage.png" },
+  { name: "Blue Raspberry",    price: 2.49, skin: "stripes", image: "blue raspberry.png" },
+  { name: "Watermelon Wave",   price: 2.69, skin: "silver",  image: "watermelon wave.png" },
+  { name: "Peach Surge",       price: 2.99, skin: "black",   image: "peach surge.png" },
+  { name: "Citrus Storm",      price: 2.49, skin: "marble",  image: "citrus storm.png" },
+  { name: "Wild Berry",        price: 2.99, skin: "white",   image: "wild berry.png" },
+  { name: "Coconut Frost",     price: 2.69, skin: "stripes", image: "coconut frost.png" },
+  { name: "Green Apple",       price: 2.49, skin: "silver",  image: "green apple.png" },
+  { name: "Guava Glow",        price: 2.99, skin: "black",   image: "guava glow.png" },
+  { name: "Cola Charge",       price: 2.69, skin: "marble",  image: "cola charge.png" },
 ];
 
 const list = document.querySelector(".product-list");

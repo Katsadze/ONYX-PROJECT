@@ -515,6 +515,114 @@ th:first-child {
 }
 
 
+.footer {
+  position: relative;
+  z-index: 3;
+  padding: 64px 6vw 24px;
+  border-radius: 28px 28px 0 0;
+  background: #fff;
+  color: #000;
+  font-family: "Epilogue", Arial, sans-serif;
+}
+
+.footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.footer-can {
+  position: absolute;
+  top: -160px;
+  right: 7vw;
+  width: clamp(110px, 15vw, 200px);
+  transform: rotate(10deg);
+  filter: drop-shadow(0 26px 22px rgb(0 0 0 / .4));
+  pointer-events: none;
+  animation: footer-float 5s ease-in-out infinite;
+}
+
+@keyframes footer-float {
+  50% {
+    translate: 0 -16px;
+  }
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 32px;
+}
+
+.footer h2 {
+  font: 400 clamp(2rem, 4vw, 3.4rem)/1.05 "Dela Gothic One", "Arial Black", sans-serif;
+}
+
+.footer-brand p {
+  margin: 16px 0 24px;
+  font-size: 16px;
+}
+
+.footer .footer-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  white-space: nowrap;
+  border-radius: 40px;
+  background: #000;
+  color: #fff;
+  font-weight: 700;
+}
+
+.footer h3 {
+  margin-bottom: 18px;
+  font-size: 13px;
+  color: #666;
+}
+
+.footer nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.footer nav a:hover, .footer-bottom a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.footer-word {
+  margin: 48px 0 20px;
+  text-align: center;
+  white-space: nowrap;
+  font: 400 20vw/.9 "Dela Gothic One", "Arial Black", sans-serif;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #ccc;
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .footer { padding: 40px 20px 20px; }
+
+  .footer-can { top: -130px; right: 28px; width: 110px; }
+
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+
+  .footer-brand { grid-column: 1 / -1; padding-right: 110px; }
+}
+@media (prefers-reduced-motion: reduce) { 
+  .footer-can { animation: none; } 
+}
+
+
 
 
 

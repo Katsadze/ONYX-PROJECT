@@ -117,3 +117,24 @@ $("#price-rows").innerHTML = Object.values(CATEGORIES).map(({ label, price }) =>
 
 render();
 
+/* ---------- Phone menu ---------- */
+const menuButton = $(".menu-btn");
+const nav = $("#nav");
+
+function setMenu(open) {
+  nav.classList.toggle("open", open);
+  menuButton.setAttribute("aria-expanded", String(open));
+  menuButton.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+}
+menuButton.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+nav.addEventListener("click", () => setMenu(false));
+document.addEventListener("keydown", (event) => { if (event.key === "Escape") setMenu(false); });
+
+/* ---------- Category links in the footer ---------- */
+window.addEventListener("hashchange", () => {
+  const key = location.hash.slice(1);
+  if (!CATEGORIES[key]) return;
+  filter = key;
+  render();
+  $("#shop").scrollIntoView();
+});
